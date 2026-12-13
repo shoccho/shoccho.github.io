@@ -9,5 +9,5 @@ highlights:
   - "Native Windows API work"
   - "Small and understandable implementation"
   - "Release-based usage"
-weight: 4
+weight: 7
 ---

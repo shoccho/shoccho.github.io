@@ -9,5 +9,5 @@ highlights:
   - "Plain JavaScript implementation"
   - "Browser storage exploration"
   - "Deployed demo available from the repo"
-weight: 7
+weight: 14
 ---

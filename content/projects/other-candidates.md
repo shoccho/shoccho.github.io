@@ -29,5 +29,5 @@ links:
   - label: "barebones-computer-using-hdl"
     url: "https://github.com/shoccho/barebones-computer-using-hdl"
     note: "computer architecture learning experiment"
-weight: 20
+weight: 30
 ---

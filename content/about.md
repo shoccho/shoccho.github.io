@@ -9,7 +9,7 @@ Professionally, I have worked on cloud-native media software, streaming-platform
 
 I am most comfortable around systems where product workflows and technical constraints meet: media ingest, scheduling, search, curation, operational tooling, and small utilities that remove repeated manual work.
 
-Outside professional work, I build small projects to understand things: OpenGL rendering, Rust graphics experiments, PNG decoding, browser APIs, desktop utilities, and other things that look simple for the first ten minutes.
+Outside professional work, I build small projects to understand things: writing picture styles to a Canon body over USB, an Android status-bar overlay, a Rust code editor, browser extensions that run their models on-device, OpenGL and Rust rendering experiments, PNG decoding, and other things that look simple for the first ten minutes.
 
 Photo: intentionally left out for now. There is room for one later, but the work should do most of the talking.
 

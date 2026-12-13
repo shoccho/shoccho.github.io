@@ -9,5 +9,5 @@ highlights:
   - "Small product idea"
   - "Cross-browser installation notes"
   - "Demo asset in the repo"
-weight: 10
+weight: 17
 ---

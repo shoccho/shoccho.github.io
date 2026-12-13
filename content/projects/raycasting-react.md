@@ -8,5 +8,5 @@ highlights:
   - "Unusual rendering constraint"
   - "Performance and collision-detection exploration"
   - "React used outside a conventional application UI"
-weight: 12
+weight: 19
 ---

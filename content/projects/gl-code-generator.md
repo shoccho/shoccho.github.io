@@ -9,5 +9,5 @@ highlights:
   - "Useful for learning graphics"
   - "Solves a focused educational problem"
   - "Includes cross-platform compile notes"
-weight: 6
+weight: 13
 ---

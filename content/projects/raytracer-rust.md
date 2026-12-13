@@ -8,5 +8,5 @@ highlights:
   - "Rust implementation"
   - "Graphics and rendering fundamentals"
   - "Learning from a respected technical resource"
-weight: 5
+weight: 12
 ---

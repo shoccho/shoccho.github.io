@@ -9,5 +9,5 @@ highlights:
   - "Textured rendering and batch rendering"
   - "Native build setup with CMake"
   - "Performance-oriented rendering experiments"
-weight: 1
+weight: 10
 ---

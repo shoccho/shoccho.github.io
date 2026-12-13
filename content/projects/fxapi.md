@@ -9,5 +9,5 @@ highlights:
   - "Developer tooling"
   - "Minimalist product direction"
   - "Release-based usage"
-weight: 9
+weight: 16
 ---

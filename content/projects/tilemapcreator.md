@@ -9,5 +9,5 @@ highlights:
   - "Clear UI workflow"
   - "Export-oriented tooling"
   - "Deployed demo available from the repo"
-weight: 8
+weight: 15
 ---

@@ -9,5 +9,5 @@ highlights:
   - "Go implementation"
   - "Media-adjacent technical curiosity"
   - "Clear scope and documented limitations"
-weight: 3
+weight: 11
 ---
